@@ -1,5 +1,7 @@
 # MLY1101 · Machine Learning — Duoc UC
 
+> **English summary.** Course material for Machine Learning (MLY1101) at Duoc UC, with tests and CI. The rest of this document is in Spanish.
+
 [![Tests](https://github.com/Giocrisrai/mly1101-machine-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/Giocrisrai/mly1101-machine-learning/actions/workflows/ci.yml)
 
 Material de trabajo de la asignatura **Machine Learning (MLY1101)**, Escuela de Informática y
