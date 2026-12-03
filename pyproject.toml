@@ -46,6 +46,9 @@ dev = [
 
 [tool.uv]
 package = false          # es un repositorio de material, no una librería instalable
+# El lock se resuelve solo para Python 3.11.5+: en 3.11.0-3.11.4 quedaría una versión
+# vulnerable de soupsieve.
+environments = ["python_full_version >= '3.11.5'"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
