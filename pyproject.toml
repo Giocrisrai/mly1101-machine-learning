@@ -32,7 +32,7 @@ waymo = ["google-cloud-storage>=2.14"]
 
 # Pipeline reproducible del notebook 04. Se instala aparte porque arrastra
 # bastantes dependencias y no hace falta para las actividades 1.1 a 1.3.
-kedro = ["kedro>=0.19", "kedro-datasets[pandas]>=3.0"]
+kedro = ["kedro>=0.19", "kedro-datasets[pandas-csvdataset,pandas-parquetdataset,pickle-pickledataset]>=3.0"]
 
 [dependency-groups]
 # Herramientas de trabajo, no de la asignatura. `uv sync` las instala por defecto.
