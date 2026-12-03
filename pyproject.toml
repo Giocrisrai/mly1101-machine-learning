@@ -49,6 +49,9 @@ package = false          # es un repositorio de material, no una librería insta
 # El lock se resuelve solo para Python 3.11.5+: en 3.11.0-3.11.4 quedaría una versión
 # vulnerable de soupsieve.
 environments = ["python_full_version >= '3.11.5'"]
+# kedro-datasets pide lxml 4.x en Python < 3.13 (solo para su XMLDataset, que el curso no usa);
+# lxml 4.x tiene vulnerabilidades sin parche en esa serie, así que se fuerza la 6.x.
+override-dependencies = ["lxml>=6.1"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
