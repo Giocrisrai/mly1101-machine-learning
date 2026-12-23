@@ -377,6 +377,28 @@ pip install -r requirements.txt
 jupyter lab notebooks/01_alumno_exploracion.ipynb
 ```
 
+### Opción E — Con Docker
+
+Solo necesitas [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows, macOS
+o Linux) y esta carpeta en tu computador. No hay que instalar Python.
+
+```bash
+docker compose up --build
+```
+
+Abre en el navegador el enlace que empieza con `http://127.0.0.1:8888/lab?token=` que aparece en
+la terminal. Lo que guardes queda en tu carpeta. Para terminar, Ctrl+C. La imagen ya
+incluye Kedro:
+
+```bash
+docker compose run --rm curso pytest
+docker compose run --rm -w /curso/kedro_mly1101 curso kedro run   # pipeline del notebook 04
+```
+
+Si el puerto 8888 está ocupado, define `PUERTO=8889` antes del comando (en PowerShell,
+`$env:PUERTO=8889`) y cambia también el número en el enlace. JupyterLab solo acepta conexiones de tu computador y pide
+el token: no lo desactives.
+
 ---
 
 ## Los datos
